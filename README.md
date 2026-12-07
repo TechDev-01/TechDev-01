@@ -16,4 +16,4 @@ Focused on building reliable backend services, clean APIs, and maintainable syst
 ### Contact
 
 * **Email:** `stebansepulveda40gmail.com`
-* **LinkedIn:** [linkedin.com/in/steban-sepulveda-1769a12a3](www.linkedin.com/in/steban-sepulveda-1769a12a3)
+* **LinkedIn:** [linkedin.com/in/steban-sepulveda-1769a12a3](https://www.linkedin.com/in/steban-sepulveda-1769a12a3/)
